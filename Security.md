@@ -1,6 +1,4 @@
-# Security considerations
-
-## High level overview
+# High level overview
 
 `icecap` only stores encrypted blobs. In order to decrypt a blob, you
 need both the cap (which is never stored within icecap) and an icecap
@@ -17,12 +15,12 @@ An attacker can not deterministically modify a blob, even if they
 don't care *which* blob, because all blobs are authenticated and
 encrypted.
 
-## How does it actually work?
+# How does it actually work?
 
 This section describes the meat and potatoes of icecap's cryptographic
 backing.
 
-### Definitions
+## Definitions
 
 - The *cap* is a unique identifier, randomly selected when the cap is
   created. It is never stored by icecap.
@@ -39,19 +37,19 @@ backing.
 - The *salt* is a not-necessarily-secret (although typically kept
   secret) parameter to the key derivation function.
 
-### Constants
+## Constants
 
 All cryptographically relevant constants, such as the sizes of
 parameters and keys, are defined in `icecap/crypto.clj`.
 
-### Assumptions
+## Assumptions
 
 Random secret keys are produced by a cryptographically secure
 pseudorandom number generator. Virtually always, this should be
 `/dev/urandom`, `CryptGenRandom` or `java.security.SecureRandom`
 (provided that it boils down to one of the previous two).
 
-### Key derivation
+## Key derivation
 
 Because of its security and performance, BLAKE2 is used in single-pass
 mode as a key derivation function. Specifically, this means:
@@ -76,7 +74,7 @@ the [HKDF paper][hkdf-paper].
 [blog-kdf]: http://www.lvh.io/posts/secure-key-derivation-performance.html
 [hkdf-paper]: http://eprint.iacr.org/2010/264
 
-### Authenticated encryption
+## Authenticated encryption
 
 Authenticated encryption is done using the NaCl `secretbox` scheme,
 which is a provably secure encrypt-then-authenticate MAC composition
@@ -92,13 +90,13 @@ details about the components, consider their respective websites:
 [Krawczyk01]: http://www.iacr.org/archive/crypto2001/21390309.pdf
 [Bellare07]: http://cseweb.ucsd.edu/~mihir/papers/oem.pdf
 
-### Set up
+## Set up
 
 An `icecap` installation picks a (secret) seed key and a (ideally
 secret, although this isn't a hard requirement) salt. The seed key and
 salt are shared amongst all API endpoints.
 
-### Creating a cap
+## Creating a cap
 
 First, randomly select a cap of the appropriate size. (Caps are
 sufficiently long that randomly choosing one results in a negligible
@@ -115,7 +113,7 @@ ahead of time, padding is removed, as suggested by the RFC.
 
 After the URL has been returned, it is discarded.
 
-### Exercising a capability
+## Exercising a capability
 
 When the URL is called, the (base64url-encoded) capability identifier
 is extracted and decoded. As when creating the capability, the
