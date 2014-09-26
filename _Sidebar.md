@@ -1,4 +1,4 @@
-* Home
+* [[Home|Home]]
 * User documentation
   * [[Introduction to capability systems|Introduction]]
   * [[Tutorial|Tutorial]]
