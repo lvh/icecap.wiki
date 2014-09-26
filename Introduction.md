@@ -37,7 +37,7 @@ paper ["Capability Myths Demolished"][CapMyths], by the same authors.
 [E]: http://erights.org/
 [CapMyths]: http://www.erights.org/elib/capability/duals/myths.html
 
-## What does it *do*?
+## What does icecap *do*?
 
 When you submit a plan of what you would like the cap to do, it
 returns a URL, which can then be used to exercise or revoke the cap.
