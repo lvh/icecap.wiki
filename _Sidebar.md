@@ -1,9 +1,10 @@
 * [[Home|Home]]
-* User documentation
-  * [[Introduction|Introduction]]
-  * [[Tutorial|Tutorial]]
+* [[Introduction|Introduction]]
+* [[Differences with other systems|Differences with other systems]]
+* End-user documentation
   * [[REST API|REST API]]
-  * [[Differences with other systems|Differences with other systems]]
+* Administrator documentation
+  * [[Setup tutorial|Setup tutorial]]
 * Developer documentation
-  * [[Stores|Stores]]
+  * [[Implementing stores|Implementing stores]]
   * [[Security|Security]]
