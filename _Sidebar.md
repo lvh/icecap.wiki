@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * User documentation
-  * [[Introduction to capability systems|Introduction]]
+  * [[Introduction|Introduction]]
   * [[Tutorial|Tutorial]]
   * [[REST API|REST API]]
   * [[Differences with other systems|Differences with other systems]]
