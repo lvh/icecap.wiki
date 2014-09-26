@@ -1,3 +1,9 @@
-Welcome to the icecap wiki!
+Welcome to the icecap wiki and documentation.
 
-This is the primary place to find documentation on icecap.
+If you're new, the [[introduction|Introduction]] is probably a good place to get started.
+
+The rest of the documentation is categorized by user group:
+
+* End-user documentation is for people who use icecap's API: creating, exercising and deleting caps.
+* Administrator documentation is for people who manage an icecap installation.
+* Developer documentation is for people who would like to hack on icecap itself.
