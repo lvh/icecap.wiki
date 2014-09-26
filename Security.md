@@ -40,7 +40,9 @@ backing.
 ## Constants
 
 All cryptographically relevant constants, such as the sizes of
-parameters and keys, are defined in `icecap/crypto.clj`.
+parameters and keys, are defined in [`icecap.crypto`][ns].
+
+[ns]: https://github.com/lvh/icecap/blob/master/src/icecap/crypto.clj
 
 ## Assumptions
 
