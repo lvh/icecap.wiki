@@ -1,7 +1,9 @@
 * Home
-* Introductory material
-  * Introduction to icecap and capability systems
-  * Up and running with icecap (tutorial)
-* In-depth material
-  * Stores
-  * Security
+* User documentation
+  * [[Introduction to capability systems|Introduction]]
+  * [[Tutorial|Tutorial]]
+  * [[REST API|REST API]]
+  * [[Differences with other systems|Differences with other systems]]
+* Developer documentation
+  * [[Stores|Stores]]
+  * [[Security|Security]]
