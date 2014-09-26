@@ -47,9 +47,8 @@ parameters and keys, are defined in [`icecap.crypto`][ns].
 ## Assumptions
 
 Random secret keys are produced by a cryptographically secure
-pseudorandom number generator. Virtually always, this should be
-`/dev/urandom`, `CryptGenRandom` or `java.security.SecureRandom`
-(provided that it boils down to one of the previous two).
+pseudorandom number generator managed by the operating system.
+Consult the [source code][ns] for the concrete implementation.
 
 ## Key derivation
 
