@@ -6,5 +6,6 @@
 * Administrator documentation
   * [[Setup tutorial|Setup tutorial]]
 * Developer documentation
+  * [[Components|Components]]
   * [[Security|Security]]
   * [[Implementing stores|Implementing stores]]
