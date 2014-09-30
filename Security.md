@@ -6,6 +6,14 @@ installation-wide secret (stored on the API servers). Furthermore, the
 blobs are stored at indices which can also only be computed from the
 cap and the installation-wide secret.
 
+This is clarified in the following diagram:
+
+![](https://cdn.rawgit.com/lvh/icecap/0d4711ae7a0630201086c3d6ac1cba89460ac881/docs/CryptoDependencies.svg)
+
+In this diagram, in order to access a node, you need access to all the nodes with arrows pointing towards that first node. For example, in order to know the cap key, you need the cap, the salt, and the seed key.
+
+The color determines where an item is stored. Red items (the capability) are only kept by the users. Yellow items are only kept by the icecap API nodes. Blue items (the blobs) are kept in the database. Items with a solid outline, such as the capability, are persisted; items with a dashed outline, like the cap key and index, are ephemeral.
+
 That means that even in the case of a complete compromise of database
 and API servers, no user data is compromised. Without the cap, an
 attacker can not compute the index into the database nor the
