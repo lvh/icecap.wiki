@@ -2,9 +2,10 @@
 * [[Introduction|Introduction]]
 * [[Differences with other systems|Differences with other systems]]
 * End-user documentation
+  * [[Tutorial|User tutorial]]
   * [[REST API|REST API]]
 * Administrator documentation
-  * [[Setup tutorial|Setup tutorial]]
+  * [[Deployment|Deployment]]
 * Developer documentation
   * [[Components|Components]]
   * [[Security|Security]]
