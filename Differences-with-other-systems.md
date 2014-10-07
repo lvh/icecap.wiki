@@ -1,6 +1,6 @@
 This page describes the differences between icecap and other systems.
 
-# Differences with other capability systems
+# With other capability systems
 
 Most other capability systems are entire programming environments. By
 contrast, icecap is a service. That has upsides and downsides.
