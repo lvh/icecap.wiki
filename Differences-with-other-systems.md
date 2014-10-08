@@ -67,3 +67,4 @@ ability to share that capability. (Technically, you can't do that in
 an object capability system either: instead, you limit the people that
 someone you give a capability to can communicate with.)
 
+[CapMyths]: http://www.erights.org/elib/capability/duals/myths.html
