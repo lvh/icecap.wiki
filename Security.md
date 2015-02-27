@@ -64,10 +64,11 @@ Because of its security and performance, BLAKE2 is used in single-pass
 mode as a key derivation function. Specifically, this means:
 
 ```
-k = blake2b(digest_size=CAPABILITY_KEY_SIZE + INDEX_SIZE,
+k = blake2b(CAPABILITY_IDENTIFIER,
+            digest_size=CAPABILITY_KEY_SIZE + INDEX_SIZE,
             salt=SALT,
             key=SEED_KEY,
-            person=CAPABILITY_IDENTIFIER).digest()
+            person="icecap blob storage").digest()
 enc_key, index = k[:CAPABILITY_KEY_SIZE], k[-INDEX_SIZE:]
 ```
 
